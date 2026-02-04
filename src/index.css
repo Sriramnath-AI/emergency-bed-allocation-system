@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Toast styling for dark mode */
+:root {
+  --toast-bg: #363636;
+  --toast-text: #fff;
+  --toast-border: #4B5563;
+}
+
+.dark {
+  --toast-bg: #1F2937;
+  --toast-text: #F9FAFB;
+  --toast-border: #374151;
+}
